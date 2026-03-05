@@ -1,0 +1,5 @@
+{
+  "name": "Virtual Trying Room",
+  "description": "A 3D virtual avatar system that generates a 360° view of a user's avatar based on an uploaded photo, allowing them to realistically try on different clothing items.",
+  "requestFramePermissions": []
+}
